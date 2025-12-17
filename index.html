@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Atatürk Üniversitesi Öğrenci Kulüpleri Sesli Asistanı</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f6f8;
+      text-align: center;
+      padding: 40px;
+    }
+
+    h2 {
+      color: #002855;
+    }
+
+    p {
+      font-size: 16px;
+      color: #333;
+    }
+
+    .info {
+      background: #eef3f8;
+      padding: 15px;
+      border-radius: 6px;
+      margin: 20px auto;
+      max-width: 600px;
+      font-size: 14px;
+    }
+
+    /* ⭐ SESLİ AJANI ORTALAMA */
+    .agent-center {
+      display: flex;
+      justify-content: center;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+<h2>🎓 Atatürk Üniversitesi Öğrenci Kulüpleri Sesli Asistanı</h2>
+
+<p>
+Bu sayfa, Atatürk Üniversitesi Öğrenci Kulüpleri Yönergesi esas alınarak  
+ElevenLabs platformu üzerinde oluşturulan sesli ajanı içermektedir.
+</p>
+
+<div class="info">
+🎤 <strong>Kullanım Talimatı:</strong><br>
+Sayfa açıldığında tarayıcı sizden <b>mikrofon izni</b> isteyecektir.<br>
+İzin verdikten sonra sesli asistan ile konuşarak yönerge hakkında
+sorularınızı sorabilirsiniz.
+</div>
+
+<!-- ElevenLabs Widget Script -->
+<script src="https://elevenlabs.io/convai-widget/index.js"></script>
+
+<!-- ⭐ ORTALANMIŞ ELEVENLABS SESLİ AJAN -->
+<div class="agent-center">
+  <elevenlabs-convai
+    agent-id="agent_2501kcper5tfesmvav5d67xbm1s5"
+    allow="microphone">
+  </elevenlabs-convai>
+</div>
+
+</body>
+</html>
+
+
+
+
+
+
